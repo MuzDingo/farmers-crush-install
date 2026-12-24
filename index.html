@@ -4,19 +4,64 @@
 <style>body{font:16px -apple-system,system-ui,sans-serif;margin:0;background:#f4f1e8;color:#2b2b2b}
 main{max-width:520px;margin:auto;padding:20px}h1{font-size:22px}p{color:#555;line-height:1.45}
 .g{display:flex;gap:14px;align-items:center;background:#fff;border-radius:16px;padding:12px;margin:10px 0;text-decoration:none;color:inherit;box-shadow:0 1px 3px #0002}
-.g img{width:60px;height:60px;border-radius:14px}.g span{display:flex;flex-direction:column}small{color:#777}h2{font-size:18px;margin:18px 0 6px}.new{background:#fff8dc;border-radius:16px;padding:4px 16px 14px}ol{padding-left:20px;line-height:1.5}video{width:100%;border-radius:12px;margin-top:6px}</style></head>
+.g img{width:60px;height:60px;border-radius:14px}.g span{display:flex;flex-direction:column}small{color:#777}h2{font-size:18px;margin:18px 0 6px}.new{background:#fff8dc;border-radius:16px;padding:4px 16px 14px}ol{padding-left:20px;line-height:1.5}video{width:100%;border-radius:12px;margin-top:6px}h3{font-size:16px;margin:16px 0 4px}label{display:block;font-size:14px;font-weight:600;margin:10px 0}input{display:block;width:100%;box-sizing:border-box;font:16px -apple-system,system-ui,sans-serif;padding:11px;margin-top:4px;border:1px solid #ccc;border-radius:10px;background:#fff}button{font:600 16px -apple-system,system-ui,sans-serif;border:0;border-radius:12px;padding:12px 16px;margin:6px 6px 0 0;background:#3f7a2f;color:#fff}button.sec{background:#e6e1d3;color:#2b2b2b}button:disabled{opacity:.5}#su-msg{font-weight:600;color:#2b2b2b;min-height:1em}#su-msg.bad{color:#b3261e}#su-msg.ok{color:#2f6b22}</style></head>
 <body><main><h1>Farmers Crush test installs</h1>
-<div class="new"><h2>New tester? Send us your iPhone ID first</h2>
-<p>The games only install on iPhones we've added. No computer needed:</p>
+<div class="new"><h2>New tester? Add your iPhone</h2>
+<p>The games only install on iPhones we've added. Two steps, no computer needed.</p>
+<h3>1. Get your iPhone ID</h3>
 <ol><li>On your iPhone, open <b>Safari</b> (not Chrome) and go to <a href="https://get.udid.io">get.udid.io</a>.</li>
 <li>Tap <b>Tap to find UDID</b>, then <b>Allow</b>.</li>
 <li>Open <b>Settings</b>, tap <b>Profile Downloaded</b> near the top, tap <b>Install</b> and enter your passcode.</li>
-<li>Safari shows your <b>UDID</b>, a long code. Copy it and text it to Jason.</li></ol>
-<p><small>You can remove the profile afterwards: Settings → General → VPN &amp; Device Management.</small></p>
-<video src="iPhone-tester-setup.mp4" controls playsinline preload="metadata"></video></div>
+<li>Safari shows your <b>UDID</b>, a long code. Copy it, then come back to this page.</li></ol>
+<video src="iPhone-tester-setup.mp4" controls playsinline preload="metadata"></video>
+<h3>2. Add it here</h3>
+<form id="su" autocomplete="off">
+<label>Your name<input id="su-name" maxlength="40" placeholder="First and last name" required></label>
+<label>iPhone ID (UDID)<input id="su-udid" placeholder="Paste it here" autocapitalize="characters" spellcheck="false" required></label>
+<label>Tester code<input id="su-code" placeholder="From Jason" autocapitalize="characters" spellcheck="false" required></label>
+<button type="submit" id="su-add">Add my iPhone</button>
+<button type="button" id="su-check" class="sec">Check if I'm added</button>
+<p id="su-msg" role="status"></p></form>
+<p><small>You can remove the profile afterwards: Settings → General → VPN &amp; Device Management.</small></p></div>
 <h2>Install the games</h2>
-<p>Once Jason says you're added, open this page in <b>Safari</b> and tap a game. Tap <b>Install</b> when asked, then check the home screen.</p>
+<p>Once the page says you're added, open it in <b>Safari</b> and tap a game. Tap <b>Install</b> when asked, then check the home screen.</p>
 <a class="g" href="itms-services://?action=download-manifest&amp;url=https://muzdingo.github.io/farmers-crush-install/farm.plist"><img src="farm.png" alt=""><span><b>Farmers Crush</b><small>1.2.0 (build 61) · tap to install</small></span></a><a class="g" href="itms-services://?action=download-manifest&amp;url=https://muzdingo.github.io/farmers-crush-install/moono.plist"><img src="moono.png" alt=""><span><b>Moo-No!</b><small>1.2.0 (build 61) · tap to install</small></span></a><a class="g" href="itms-services://?action=download-manifest&amp;url=https://muzdingo.github.io/farmers-crush-install/farmkle.plist"><img src="farmkle.png" alt=""><span><b>Farmkle</b><small>1.2.0 (build 61) · tap to install</small></span></a><a class="g" href="itms-services://?action=download-manifest&amp;url=https://muzdingo.github.io/farmers-crush-install/stableroad.plist"><img src="stableroad.png" alt=""><span><b>Stable Road</b><small>1.2.0 (build 61) · tap to install</small></span></a><a class="g" href="itms-services://?action=download-manifest&amp;url=https://muzdingo.github.io/farmers-crush-install/tenacres.plist"><img src="tenacres.png" alt=""><span><b>Ten Acres</b><small>1.2.0 (build 61) · tap to install</small></span></a><a class="g" href="itms-services://?action=download-manifest&amp;url=https://muzdingo.github.io/farmers-crush-install/farmshot.plist"><img src="farmshot.png" alt=""><span><b>Farm Shot</b><small>1.4.3 (build 61) · tap to install</small></span></a>
 <p><small>If a game opens with "Untrusted Developer" or won't open, go to Settings → General → VPN &amp; Device Management.
 On iOS 16 or later you may also need Settings → Privacy &amp; Security → <b>Developer Mode</b> → On (the iPhone restarts).
-These builds only install on iPhones registered for testing.</small></p></main></body></html>
+These builds only install on iPhones registered for testing.</small></p></main><script>
+(function(){
+var K="AIzaSyA_-I8AjNw7bFWSnTU_t11-b84Oi1f29P8",B="https://firestore.googleapis.com/v1/projects/farmers-crush/databases/(default)/documents/signup/";
+var $=function(i){return document.getElementById(i)},msg=$("su-msg");
+function say(t,c){msg.textContent=t;msg.className=c||""}
+function store(k,v){try{v===undefined?v=localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){}return v}
+["su-name","su-udid","su-code"].forEach(function(i){var v=store(i);if(v)$(i).value=v});
+function udid(){var u=$("su-udid").value.replace(/[\s\u200b]/g,"");
+  if(/^[0-9a-f]{8}-?[0-9a-f]{16}$/i.test(u)){u=u.replace("-","").toUpperCase();return u.slice(0,8)+"-"+u.slice(8)}
+  if(/^[0-9a-f]{40}$/i.test(u))return u.toLowerCase();return ""}
+function code(){return $("su-code").value.trim().toUpperCase().replace(/[^A-Z0-9]/g,"")}
+function busy(b){$("su-add").disabled=$("su-check").disabled=b}
+var TEXT={"new":["Got it! You're on the list. We add new iPhones every hour, then the games take about 30 to 40 minutes to build. Check back here later.","ok"],
+ "queued":["Your iPhone is being added now. The games will be ready to install in about 30 to 40 minutes. Check back here.","ok"],
+ "added":["You're added! Scroll down and tap a game to install it.","ok"],
+ "full":["We've run out of iPhone spots for this year. Jason will be in touch.","bad"],
+ "bad":["That iPhone ID didn't look right. Check it and try again.","bad"]};
+async function status(u,c){var r=await fetch(B+c+"/iphones/"+u+"?key="+K);
+  if(r.status==404){say("We don't have that iPhone yet. Fill in all three boxes and tap Add my iPhone.","bad");return}
+  if(r.status==403){say("That tester code isn't right. Ask Jason for it.","bad");return}
+  if(!r.ok){say("Something went wrong. Try again in a minute.","bad");return}
+  var d=await r.json(),st=(d.fields&&d.fields.st&&d.fields.st.stringValue)||"new",t=TEXT[st]||TEXT["new"];say(t[0],t[1])}
+function check(needName){var u=udid(),c=code(),n=$("su-name").value.trim();
+  if(needName&&!n){say("Type your name.","bad");return null}
+  if(!u){say("That doesn't look like an iPhone ID. It's a long code like 00008120-000A14CE213BA01E.","bad");return null}
+  if(!c){say("Type the tester code Jason gave you.","bad");return null}
+  store("su-name",n);store("su-udid",u);store("su-code",c);return {u:u,c:c,n:n}}
+$("su").addEventListener("submit",async function(e){e.preventDefault();var v=check(true);if(!v)return;busy(true);say("Adding…");
+  try{var r=await fetch(B+v.c+"/iphones?documentId="+encodeURIComponent(v.u)+"&key="+K,{method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({fields:{name:{stringValue:v.n.slice(0,40)},st:{stringValue:"new"}}})});
+    if(r.ok)say(TEXT["new"][0],"ok");else if(r.status==409)await status(v.u,v.c);
+    else if(r.status==403)say("That tester code isn't right. Ask Jason for it.","bad");else say("Something went wrong. Try again in a minute.","bad")}
+  catch(x){say("No connection. Try again in a minute.","bad")}busy(false)});
+$("su-check").addEventListener("click",async function(){var v=check(false);if(!v)return;busy(true);say("Checking…");
+  try{await status(v.u,v.c)}catch(x){say("No connection. Try again in a minute.","bad")}busy(false)});
+})();
+</script></body></html>
